@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquid Glass Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sound-toggle" id="soundToggle">
+        🔊
+    </div>
+    
+    <div class="container">
+        <div class="glass-card">
+            <h1 class="title">Liquid Glass Tic Tac Toe</h1>
+            <div class="game-mode-selector">
+                <h3>Game Mode</h3>
+                <div class="mode-buttons">
+                    <button class="mode-btn active" data-mode="pvp">Player vs Player</button>
+                    <button class="mode-btn" data-mode="ai">Player vs AI</button>
+                </div>
+            </div>
+            
+            <div class="game-info">
+                <div class="current-player">
+                    <span class="player-label">Current Player:</span>
+                    <span class="player-symbol" id="currentPlayer">X</span>
+                    <div class="ai-thinking" id="aiThinking" style="display: none;">
+                        <span class="thinking-text">AI is thinking...</span>
+                        <div class="thinking-dots">
+                            <span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>
+                <div class="score">
+                    <div class="score-item">
+                        <span class="score-label">Player X:</span>
+                        <span class="score-value" id="scoreX">0</span>
+                    </div>
+                    <div class="score-item">
+                        <span class="score-label">Player O:</span>
+                        <span class="score-value" id="scoreO">0</span>
+                    </div>
+                    <div class="score-item ai-score" id="aiScoreItem" style="display: none;">
+                        <span class="score-label">AI:</span>
+                        <span class="score-value" id="scoreAI">0</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="game-board" id="gameBoard">
+                <div class="cell" data-index="0"></div>
+                <div class="cell" data-index="1"></div>
+                <div class="cell" data-index="2"></div>
+                <div class="cell" data-index="3"></div>
+                <div class="cell" data-index="4"></div>
+                <div class="cell" data-index="5"></div>
+                <div class="cell" data-index="6"></div>
+                <div class="cell" data-index="7"></div>
+                <div class="cell" data-index="8"></div>
+            </div>
+            
+            <div class="game-controls">
+                <button class="glass-button" id="resetBtn">New Game</button>
+                <button class="glass-button" id="clearScoreBtn">Clear Score</button>
+                <button class="glass-button" id="undoBtn" style="display: none;">Undo Move</button>
+            </div>
+            
+            <div class="game-stats">
+                <div class="stat-item">
+                    <span class="stat-label">Games Played:</span>
+                    <span class="stat-value" id="gamesPlayed">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Win Streak:</span>
+                    <span class="stat-value" id="winStreak">0</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Best Streak:</span>
+                    <span class="stat-value" id="bestStreak">0</span>
+                </div>
+            </div>
+            
+            <div class="achievements" id="achievements">
+                <h4>Achievements</h4>
+                <div class="achievement-list" id="achievementList">
+                    <!-- Achievements will be populated by JavaScript -->
+                </div>
+            </div>
+            
+            <div class="game-status" id="gameStatus"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
